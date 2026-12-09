@@ -57,11 +57,11 @@ struct PostCardView: View {
 
     private var headerRow: some View {
         HStack(alignment: .center, spacing: 10) {
-            AvatarView(
-                symbolName: post.author.avatarSymbol,
-                colorHex: post.author.avatarColorHex,
-                size: 38
-            )
+//            AvatarView(
+//                symbolName: post.author.avatarSymbol,
+//                colorHex: post.author.avatarColorHex,
+//                size: 38
+//            )
 
             VStack(alignment: .leading, spacing: 2) {
                 HStack(spacing: 6) {
@@ -69,14 +69,14 @@ struct PostCardView: View {
                         .font(.subheadline.weight(.semibold))
                         .foregroundStyle(.primary)
 
-                    if let badge = post.author.roleBadge {
-                        Text(badge)
-                            .font(.caption2.weight(.semibold))
-                            .foregroundStyle(.tint)
-                            .padding(.horizontal, 6)
-                            .padding(.vertical, 2)
-                            .background(.tint.opacity(0.12), in: Capsule())
-                    }
+//                    if let badge = post.author.roleBadge {
+//                        Text(badge)
+//                            .font(.caption2.weight(.semibold))
+//                            .foregroundStyle(.tint)
+//                            .padding(.horizontal, 6)
+//                            .padding(.vertical, 2)
+//                            .background(.tint.opacity(0.12), in: Capsule())
+//                    }
 
                     Text("• \(post.relativeTimestamp)")
                         .font(.caption)

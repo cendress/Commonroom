@@ -12,9 +12,6 @@ struct FeedPaginationFooter: View {
             if isLoadingMore {
                 HStack(spacing: 10) {
                     ProgressView()
-                    Text("Loading more posts...")
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
                 }
                 .frame(maxWidth: .infinity)
                 .padding(.vertical, 14)

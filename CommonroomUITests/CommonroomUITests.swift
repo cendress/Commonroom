@@ -2,7 +2,6 @@
 //  CommonroomUITests.swift
 //  CommonroomUITests
 //
-//  Created by Christopher Endress on 12/7/26.
 //
 
 import XCTest
